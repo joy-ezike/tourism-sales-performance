@@ -15,6 +15,11 @@ This portfolio case study examines how a tourism company can better understand i
 - Built a Tableau dashboard with filters for segment, product, city tier, and job type.
 - Used Excel and PowerPoint as supporting tools.
 
+- ## SQL analysis
+
+- [01 — Data cleaning and validation](analysis/01_data_cleaning.sql)
+- [02 — Exploratory data analysis](analysis/02_exploratory_analysis.sql)
+
 ## Key findings
 
 - **Families accounted for 76% of customers.** Young Adult Travelers had the highest observed conversion rate (25.18%), while Standard Family Travelers generated more purchases (368 vs. 106).
