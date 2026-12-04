@@ -31,7 +31,7 @@ The source workbook is not included in this repository.
 ## Supporting materials
 
 - [Excel analysis workbook](analysis/Tourism...working.xlsx)
-- [PowerPoint slides](Tourism_Full_Consulting_Deck.pptx)
+- [PowerPoint slides](analysis/Tourism_Full_Consulting_Deck.pptx)
   
 
 ## Key findings
