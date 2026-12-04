@@ -17,20 +17,21 @@ This portfolio case study examines how a tourism company can better understand i
 - Built a Tableau dashboard with filters for segment, product, city tier, and job type.
 - Used Excel and PowerPoint as supporting tools.
 
-- ## Data source
+## Data source
 
 The project uses `Tourism--1-.xlsx`, the workbook supplied with the **Data in Motion Travel Analytics** case study brief. It contains customer demographics, travel preferences, sales interactions, and purchase outcomes for customers who were pitched tourism products.
 
 The source workbook is not included in this repository.
 
-- ## SQL analysis
+## SQL analysis
 
 - [01 — Data cleaning and validation](analysis/01_data_cleaning.sql)
 - [02 — Exploratory data analysis](analysis/02_exploratory_analysis.sql)
 
-- ## Supporting materials
+## Supporting materials
 
 - [Excel analysis workbook](analysis/Tourism...working.xlsx)
+  
 
 ## Key findings
 
