@@ -8,6 +8,8 @@ This portfolio case study examines how a tourism company can better understand i
 
 ![Tourism Sales Performance portfolio poster](tourism-sales-portfolio-dashboard-no-banner.png)
 
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/TourismSalesPerformance/ExecutiveSalesDashboard)
+
 ## Approach
 
 - Used SQL Server to check for duplicate customers, missing values, and inconsistent categories.
