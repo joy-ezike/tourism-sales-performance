@@ -6,6 +6,8 @@ This portfolio case study examines how a tourism company can better understand i
 
 **4,888 customers · 920 purchases · 18.82% overall conversion**
 
+![Tourism Sales Performance portfolio poster](tourism-sales-portfolio-dashboard-no-banner.png)
+
 ## Approach
 
 - Used SQL Server to check for duplicate customers, missing values, and inconsistent categories.
