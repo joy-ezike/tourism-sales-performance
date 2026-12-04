@@ -28,6 +28,10 @@ The source workbook is not included in this repository.
 - [01 — Data cleaning and validation](analysis/01_data_cleaning.sql)
 - [02 — Exploratory data analysis](analysis/02_exploratory_analysis.sql)
 
+- ## Supporting materials
+
+- [Excel analysis workbook](analysis/Tourism...working.xlsx)
+
 ## Key findings
 
 - **Families accounted for 76% of customers.** Young Adult Travelers had the highest observed conversion rate (25.18%), while Standard Family Travelers generated more purchases (368 vs. 106).
